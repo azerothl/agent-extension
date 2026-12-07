@@ -30,6 +30,7 @@ Catalogue des skills, serveurs MCP et outils que l’on peut ajouter à un envir
 - **@cnemalek, 29 novembre 2026** · Sélection d’outils pour concevoir, animer et tester des interfaces. [Post sur X](https://x.com/cnemalek/status/2127125683528741253)
 - **Firebase, 2 décembre 2026** · Présentation des skills, du MCP et du plugin pour développer avec Firebase depuis un agent. [Vidéo officielle](https://www.youtube.com/watch?v=VlIjkezWse4)
 - **AgenticSkills, consulté le 7 décembre 2026** · La fiche Animate signale aussi les skills Stitch de Google Labs pour la création et la conversion de maquettes. [Fiche Animate](https://agenticskills.io/skills/animate#related-skills) · [Dépôt Stitch](https://github.com/google-labs-code/stitch-skills)
+- **@Argona0x, 7 décembre 2026** · Sélection de vingt dépôts sur l’évaluation des agents, l’optimisation de programmes, la génération de skills et la mémoire. [Post sur X](https://x.com/Argona0x/status/2129977193094590828)
 
 Les publications servent à repérer des projets. Chaque fiche renvoie au dépôt du mainteneur et, le cas échéant, à la documentation de la fonctionnalité ou de la licence.
 
@@ -204,6 +205,17 @@ Pour le design web, `impeccable` et `frontend-design` figurent déjà parmi les 
 | Qdrant | Base vectorielle + API | Indexe des embeddings pour retrouver des passages ou objets par similarité, avec filtres sur les métadonnées. Déploiement local ou hébergé. | 2026-11-10 | [Qdrant](https://github.com/qdrant/qdrant) |
 | Langfuse | Plateforme + SDK | Trace les appels aux modèles et aux outils, mesure l’usage et évalue des workflows d’agents. Les SDK envoient les traces vers une instance hébergée ou autohébergée. | 2026-11-10 | [Langfuse](https://github.com/langfuse/langfuse) |
 | Sentry Toolkit | MCP + CLI | Recherche les erreurs et les traces d’une application dans Sentry et aide à trier les incidents. Le MCP distant prend en charge OAuth et peut être limité à un projet. L’ancien dépôt `getsentry/sentry-mcp` redirige vers le Toolkit. | 2026-11-10 | [Sentry Toolkit](https://github.com/getsentry/toolkit) · [Documentation MCP](https://mcp.sentry.dev/) |
+
+## Évaluation, optimisation et mémoire des agents
+
+| Nom | Type | Usage et prérequis | Vérifié le | Source |
+| --- | --- | --- | --- | --- |
+| GEPA | Bibliothèque Python + skill | Propose des variantes de prompts, d’instructions ou de code à partir des traces d’exécution. Un évaluateur défini pour la tâche mesure chaque variante. Le dépôt documente un skill compatible avec Codex. Licence MIT. | 2026-12-07 | [Dépôt officiel](https://github.com/gepa-ai/gepa) · [Guide du skill](https://gepa.dev/guides/agent-skill/) · [Licence](https://github.com/gepa-ai/gepa/blob/main/LICENSE) |
+| Verifiers | Bibliothèque Python | Définit des tâches et des fonctions de score pour évaluer des agents sur plusieurs tours ou entraîner des modèles par renforcement. Python 3.11 à 3.14. Licence MIT. | 2026-12-07 | [Prime Intellect](https://github.com/PrimeIntellect-ai/verifiers) · [Licence](https://github.com/PrimeIntellect-ai/verifiers/blob/main/LICENSE) |
+| EverOS | Bibliothèque Python + service local | Enregistre des conversations et des traces d’agents en Markdown avec des index locaux pour la recherche. Python 3.12+. Le démarrage documenté avec OpenRouter utilise des modèles hébergés et demande une clé API. Licence Apache-2.0. | 2026-12-07 | [EverMind AI](https://github.com/EverMind-AI/EverOS) · [Licence](https://github.com/EverMind-AI/EverOS/blob/main/LICENSE) |
+| Agent Lightning | Framework Python + skill | Le skill aide Codex à mesurer l’effet d’un changement de prompt, d’outil ou de modèle sur la qualité, le coût et la vitesse d’un agent. Il demande un agent modifiable et un benchmark. Le dépôt fournit aussi un framework d’entraînement par renforcement. Licence MIT. | 2026-12-07 | [Microsoft](https://github.com/microsoft/agent-lightning) · [Skill officiel](https://github.com/microsoft/agent-lightning/tree/main/skills) · [Licence](https://github.com/microsoft/agent-lightning/blob/main/LICENSE) |
+| ShinkaEvolve | Bibliothèque Python + pack de skills | Génère et compare des variantes d’un programme à l’aide d’un évaluateur, par exemple pour améliorer les performances d’un algorithme. Exécution locale ou sur Slurm, Python 3.10+ et accès à un modèle de génération. Skills compatibles avec Codex. Paquet en alpha, sous licence Apache-2.0. | 2026-12-07 | [Sakana AI](https://github.com/SakanaAI/ShinkaEvolve) · [Guide des skills](https://sakanaai.github.io/ShinkaEvolve/agentic_usage/) · [Licence](https://github.com/SakanaAI/ShinkaEvolve/blob/main/LICENSE) |
+| AutoHarness | Plugin Claude Code | Transforme des enseignements tirés de sessions en skills et fusionne les skills qu’il a générés pour un même scénario. Les sous-agents d’analyse reçoivent par défaut un extrait expurgé et un résumé de la session. Python 3.11+. Licence MIT. | 2026-12-07 | [Tigerless Labs](https://github.com/tigerless-labs/autoharness) · [Licence](https://github.com/tigerless-labs/autoharness/blob/main/LICENSE) |
 
 ## Tenir le catalogue à jour
 
